@@ -24,9 +24,10 @@ const app = express();
 
 // Middleware
 app.use(cors({
-  origin: "https://ticket-booking-app-frontend.onrender.com", 
+  origin: "https://ticket-booking-app-lqal.onrender.com",  // correct frontend domain
   credentials: true,
 }));
+
 app.use(express.json());
 
 // Routes
