@@ -23,7 +23,10 @@ connectDB();
 const app = express();
 
 // Middleware
-app.use(cors());
+app.use(cors({
+  origin: "https://ticket-booking-app-frontend.onrender.com", 
+  credentials: true,
+}));
 app.use(express.json());
 
 // Routes
